@@ -7,6 +7,27 @@ A React Native mobile app that reads a restaurant bill photo and splits the tota
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><b>Empty state</b></td>
+    <td align="center"><b>Description entered</b></td>
+    <td align="center"><b>Bill + split results</b></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/01-initial.png" width="220" alt="Initial empty state"/></td>
+    <td><img src="screenshots/02-description.png" width="220" alt="Description entered"/></td>
+    <td><img src="screenshots/04-top-with-image.png" width="220" alt="Receipt image and split results"/></td>
+  </tr>
+</table>
+
+**Desktop / web view**
+
+![Desktop results view](screenshots/05-desktop-results.png)
+
+---
+
 ## Overview
 
 SplitwiseAI lets a group of diners photograph their bill, describe how it should be split in plain text, and instantly receive a per-person breakdown — no manual math, no re-typing numbers. It targets anyone who splits restaurant bills and wants a single-step workflow from photo to result.
